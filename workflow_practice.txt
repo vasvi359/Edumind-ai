@@ -1,0 +1,7 @@
+Git Workflow Practice
+
+I am learning how to:
+1. Create feature branches.
+2. Make changes in VS Code.
+3. Commit changes using GitHub Desktop.
+4. Push feature branches to GitHub.
